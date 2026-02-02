@@ -1,0 +1,1 @@
+TO RUN - uvicorn app.main:app --reload  --host 0.0.0.0 --port 3001
